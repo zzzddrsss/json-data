@@ -1,0 +1,44 @@
+{
+ "schema": "json_archive_manifest_v1",
+ "archive_repo": "zzzddrsss/json-data",
+ "retention": "permanent",
+ "files": [
+  {
+   "source_repo": "zzzddrsss/e7-crypto-1d-annual-data",
+   "source_repo_name": "e7-crypto-1d-annual-data",
+   "source_path": "daily/20251225.json",
+   "archive_path": "e7-crypto-1d-annual-data/daily/20251225.json",
+   "bytes": 42571,
+   "sha256": "c1c3944c60a5c3e50d122ed15260c72607b2d9ba108a4010178e564f6ddfbee1",
+   "restored_from_history": true,
+   "source_commit": "5ee568d38cb147e57d23dded1ab766f9971bbb80",
+   "deleted_in_commit": "2a1be188491e34e4ee8a4a003d65e2c5c0e9bcf2",
+   "archived_at": "2026-12-28T03:14:53Z"
+  },
+  {
+   "source_repo": "zzzddrsss/e7-crypto-1d-annual-data",
+   "source_repo_name": "e7-crypto-1d-annual-data",
+   "source_path": "daily/20261225.json",
+   "archive_path": "e7-crypto-1d-annual-data/daily/20261225.json",
+   "bytes": 86305,
+   "sha256": "d99219cd8a925024497c6a8e36ad17feab6e095b451444a76103a9a8b5246b50",
+   "restored_from_history": false,
+   "source_commit": "7af6431ca2aa3d7ccdb159ad656eed4b42f3cf4b",
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-28T03:14:53Z"
+  },
+  {
+   "source_repo": "zzzddrsss/e7-crypto-1d-annual-data",
+   "source_repo_name": "e7-crypto-1d-annual-data",
+   "source_path": "daily/20261226.json",
+   "archive_path": "e7-crypto-1d-annual-data/daily/20261226.json",
+   "bytes": 86193,
+   "sha256": "f24165e54d6233fb7721bca306a57baa689fd083e00eeb1ccff251692327f1ea",
+   "restored_from_history": false,
+   "source_commit": "7af6431ca2aa3d7ccdb159ad656eed4b42f3cf4b",
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-28T03:14:53Z"
+  }
+ ],
+ "updated_at": "2026-12-28T03:14:53Z"
+}
