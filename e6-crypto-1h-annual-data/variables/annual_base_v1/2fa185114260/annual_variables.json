@@ -1,0 +1,1145 @@
+{
+ "schema": "crypto_1h_annual_vars_v1",
+ "market": "crypto_1h",
+ "calc_version": 1,
+ "rule_fingerprint": "2fa185114260",
+ "policy": {
+  "schema": "crypto_1h_annual_base_v1",
+  "rule_version": "annual_base_v1",
+  "method": "config_split_fixed_min_closed",
+  "interval": "1h",
+  "inner_min_closed_trades": 20,
+  "inner_min_symbols": 5,
+  "reused_old_run_years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "reused_old_run_min_closed_trades": 100,
+  "new_line_years": [
+   2025,
+   2026
+  ],
+  "source": "merged_crypto_1h_2020_2026",
+  "feature_set": "F3",
+  "round_trip_cost_bp": 10.0,
+  "exit_default": "fixed_hold_to_H_close",
+  "holding_bars": [
+   4,
+   6
+  ],
+  "latest_exit_bars": 6,
+  "hard_stop_pct": 5.0,
+  "hard_stop_default_enabled": false
+ },
+ "generated_at": "2026-12-26T02:42:13Z",
+ "years": {
+  "2020": {
+   "min_closed_trades": 100,
+   "base_mode": "reused_old_run_fixed",
+   "fallback_used": false,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 1.5
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": null,
+     "n_closed": 9010,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": false,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": -8.573729743032178,
+     "n_closed": 93,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": null,
+     "n_closed": 6626,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": false,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": 26.777797627202364,
+     "n_closed": 127,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": null,
+     "n_closed": 6120,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": false,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": 37.21800644541395,
+     "n_closed": 117,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": true,
+   "decision_status": "estimable",
+   "selection_reason": null,
+   "inner_year": 2019,
+   "model_pack": {},
+   "cycle": {},
+   "source": "reused_old_run_2020_2024",
+   "source_detail": {
+    "merged_year": 2020,
+    "merge_source": "reused_old_run_2020_2024",
+    "main_result": {
+     "n_closed": 561,
+     "net_bp_per_trade": 49.84515568997,
+     "net_bp_sum": 27963.13234207317,
+     "decision_status": "estimable",
+     "n_signals": 868,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.5,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 4409,
+     "net_bp_per_trade": 5.489350260859978,
+     "net_bp_sum": 24202.545300131642,
+     "decision_status": "estimable",
+     "n_signals": 7671,
+     "selected_barrier_id": "WIDE_TP",
+     "thresholds": {
+      "delta": 0.025,
+      "kappa": 1.5,
+      "rho": 0.5
+     }
+    }
+   }
+  },
+  "2021": {
+   "min_closed_trades": 100,
+   "base_mode": "reused_old_run_fixed",
+   "fallback_used": false,
+   "barrier_spec": {
+    "id": "WIDE_TP",
+    "k_tp": 1.5,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.025,
+    "rho": 0.5,
+    "kappa": 2.0
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": -3.6764059850298314,
+     "n_closed": 2420,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": -6.87733390584236,
+     "n_closed": 196,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": -9.944728197508203,
+     "n_closed": 2990,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": 8.131588338919249,
+     "n_closed": 782,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": -15.109540565186782,
+     "n_closed": 1786,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": 8.02422872688149,
+     "n_closed": 614,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": true,
+   "decision_status": "estimable",
+   "selection_reason": null,
+   "inner_year": 2020,
+   "model_pack": {},
+   "cycle": {},
+   "source": "reused_old_run_2020_2024",
+   "source_detail": {
+    "merged_year": 2021,
+    "merge_source": "reused_old_run_2020_2024",
+    "main_result": {
+     "n_closed": 1812,
+     "net_bp_per_trade": 10.222652840550046,
+     "net_bp_sum": 18523.44694707668,
+     "decision_status": "estimable",
+     "n_signals": 2837,
+     "selected_barrier_id": "WIDE_TP",
+     "thresholds": {
+      "delta": 0.025,
+      "kappa": 2.0,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 135,
+     "net_bp_per_trade": 93.2753321826385,
+     "net_bp_sum": 12592.169844656197,
+     "decision_status": "estimable",
+     "n_signals": 204,
+     "selected_barrier_id": "WIDE_TP",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.0,
+      "rho": 0.5
+     }
+    }
+   }
+  },
+  "2022": {
+   "min_closed_trades": 100,
+   "base_mode": "reused_old_run_fixed",
+   "fallback_used": false,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 1.0
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": -50.863897309934615,
+     "n_closed": 151,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": -10.181038803367402,
+     "n_closed": 11,
+     "n_symbols": 7,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": -12.267341378065524,
+     "n_closed": 278,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": 13.33735563001134,
+     "n_closed": 118,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": -68.60986020712595,
+     "n_closed": 245,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": -40.97684742795414,
+     "n_closed": 122,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": true,
+   "decision_status": "estimable",
+   "selection_reason": null,
+   "inner_year": 2021,
+   "model_pack": {},
+   "cycle": {},
+   "source": "reused_old_run_2020_2024",
+   "source_detail": {
+    "merged_year": 2022,
+    "merge_source": "reused_old_run_2020_2024",
+    "main_result": {
+     "n_closed": 35,
+     "net_bp_per_trade": 139.88149286470681,
+     "net_bp_sum": 4895.852250264738,
+     "decision_status": "estimable",
+     "n_signals": 37,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.0,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 15,
+     "net_bp_per_trade": 127.8855876525352,
+     "net_bp_sum": 1918.283814788028,
+     "decision_status": "estimable",
+     "n_signals": 22,
+     "selected_barrier_id": "WIDE_TP",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.0,
+      "rho": 0.5
+     }
+    }
+   }
+  },
+  "2023": {
+   "min_closed_trades": 100,
+   "base_mode": "reused_old_run_fixed",
+   "fallback_used": false,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 1.5
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": -89.06689986506798,
+     "n_closed": 21,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": -35.09549331053602,
+     "n_closed": 20,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": -54.60401659190034,
+     "n_closed": 281,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": -13.120588313208478,
+     "n_closed": 327,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": -29.281130724206076,
+     "n_closed": 374,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": 6.532086577410243,
+     "n_closed": 192,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": true,
+   "decision_status": "estimable",
+   "selection_reason": null,
+   "inner_year": 2022,
+   "model_pack": {},
+   "cycle": {},
+   "source": "reused_old_run_2020_2024",
+   "source_detail": {
+    "merged_year": 2023,
+    "merge_source": "reused_old_run_2020_2024",
+    "main_result": {
+     "n_closed": 144,
+     "net_bp_per_trade": 3.9136541901203463,
+     "net_bp_sum": 563.5662033773299,
+     "decision_status": "estimable",
+     "n_signals": 213,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.5,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 179,
+     "net_bp_per_trade": 3.3330266499063494,
+     "net_bp_sum": 596.6117703332366,
+     "decision_status": "estimable",
+     "n_signals": 338,
+     "selected_barrier_id": "WIDE_TP",
+     "thresholds": {
+      "delta": 0.025,
+      "kappa": 1.0,
+      "rho": 0.5
+     }
+    }
+   }
+  },
+  "2024": {
+   "min_closed_trades": 100,
+   "base_mode": "reused_old_run_fixed",
+   "fallback_used": false,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 2.0
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": -51.47182891623129,
+     "n_closed": 11,
+     "n_symbols": 4,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": -3.601928722375405,
+     "n_closed": 52,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": -23.18264512368948,
+     "n_closed": 158,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": 0.8511950625211779,
+     "n_closed": 289,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": -17.444790880026055,
+     "n_closed": 212,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": -12.36577945308693,
+     "n_closed": 171,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": true,
+   "decision_status": "estimable",
+   "selection_reason": null,
+   "inner_year": 2023,
+   "model_pack": {},
+   "cycle": {},
+   "source": "reused_old_run_2020_2024",
+   "source_detail": {
+    "merged_year": 2024,
+    "merge_source": "reused_old_run_2020_2024",
+    "main_result": {
+     "n_closed": 120,
+     "net_bp_per_trade": -21.56046726991538,
+     "net_bp_sum": -2587.256072389846,
+     "decision_status": "estimable",
+     "n_signals": 153,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 2.0,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 285,
+     "net_bp_per_trade": -15.958174441445705,
+     "net_bp_sum": -4548.079715812026,
+     "decision_status": "estimable",
+     "n_signals": 509,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 2.0,
+      "rho": 0.5
+     }
+    }
+   }
+  },
+  "2025": {
+   "min_closed_trades": 20,
+   "base_mode": "config_split_fixed",
+   "fallback_used": true,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 1.0
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": -282.58777481393855,
+     "n_closed": 4,
+     "n_symbols": 3,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": 29.793650553034567,
+     "n_closed": 3,
+     "n_symbols": 3,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": -53.528712614619465,
+     "n_closed": 88,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": -145.94480268177753,
+     "n_closed": 21,
+     "n_symbols": 8,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": -72.88766958880029,
+     "n_closed": 127,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": -31.653448899127465,
+     "n_closed": 13,
+     "n_symbols": 9,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": false,
+   "decision_status": "decision_not_estimable",
+   "selection_reason": "decision_not_estimable_balanced_research_fallback",
+   "inner_year": 2024,
+   "model_pack": {},
+   "cycle": {},
+   "source": "line_2025",
+   "source_detail": {
+    "merged_year": 2025,
+    "merge_source": "line_2025",
+    "main_result": {
+     "n_closed": 0,
+     "net_bp_per_trade": null,
+     "net_bp_sum": 0.0,
+     "n_signals": 0,
+     "n_symbols": 0,
+     "decision_status": "decision_not_estimable",
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.0,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 2036,
+     "net_bp_per_trade": 3.7512380312848976,
+     "net_bp_sum": 7637.520631696051,
+     "decision_status": "estimable",
+     "n_signals": 3421,
+     "selected_barrier_id": "WIDE_TP",
+     "thresholds": {
+      "delta": 0.0,
+      "kappa": 1.5,
+      "rho": 0.5
+     }
+    }
+   }
+  },
+  "2026": {
+   "min_closed_trades": 20,
+   "base_mode": "config_split_fixed",
+   "fallback_used": false,
+   "barrier_spec": {
+    "id": "BALANCED",
+    "k_tp": 1.0,
+    "k_sl": 1.0
+   },
+   "thresholds": {
+    "delta": 0.05,
+    "rho": 0.5,
+    "kappa": 2.0
+   },
+   "inner_evaluations": {
+    "2_-1": {
+     "H": 2,
+     "side": -1,
+     "conservative_score": null,
+     "n_closed": 0,
+     "n_symbols": 0,
+     "cluster_ok": false,
+     "block_ok": false,
+     "review_required": 0
+    },
+    "2_1": {
+     "H": 2,
+     "side": 1,
+     "conservative_score": 2.4071023124122326,
+     "n_closed": 11,
+     "n_symbols": 8,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_-1": {
+     "H": 4,
+     "side": -1,
+     "conservative_score": -83.94576538988052,
+     "n_closed": 37,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "4_1": {
+     "H": 4,
+     "side": 1,
+     "conservative_score": -34.7887262840568,
+     "n_closed": 53,
+     "n_symbols": 10,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_-1": {
+     "H": 6,
+     "side": -1,
+     "conservative_score": -26.866244845878644,
+     "n_closed": 30,
+     "n_symbols": 8,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    },
+    "6_1": {
+     "H": 6,
+     "side": 1,
+     "conservative_score": 4.142105842251062,
+     "n_closed": 28,
+     "n_symbols": 8,
+     "cluster_ok": true,
+     "block_ok": true,
+     "review_required": 0
+    }
+   },
+   "pack_valid": true,
+   "decision_status": "estimable",
+   "selection_reason": null,
+   "inner_year": 2025,
+   "model_pack": {
+    "file": "crypto_1h_2026_BALANCED_42f8ec8a7f4b18efdcda.pkl",
+    "sha256": "8d4cb527d62d0975428d408efae97d6d91076f2f5f22d6f0c8c15bad2823951a",
+    "model_content_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243"
+   },
+   "cycle": {},
+   "source": "line_2026",
+   "source_detail": {
+    "merged_year": 2026,
+    "merge_source": "line_2026",
+    "main_result": {
+     "n_closed": 27,
+     "net_bp_per_trade": 52.06336693369773,
+     "net_bp_sum": 1405.7109072098388,
+     "decision_status": "estimable",
+     "n_signals": 39,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 2.0,
+      "rho": 0.5
+     }
+    },
+    "control_result": {
+     "n_closed": 116,
+     "net_bp_per_trade": -22.406725508975434,
+     "net_bp_sum": -2599.1801590411505,
+     "decision_status": "estimable",
+     "n_signals": 156,
+     "selected_barrier_id": "BALANCED",
+     "thresholds": {
+      "delta": 0.05,
+      "kappa": 1.0,
+      "rho": 0.5
+     }
+    }
+   }
+  }
+ },
+ "defaults": {
+  "fallback_min_closed_trades": 20,
+  "barrier_spec": {
+   "id": "BALANCED",
+   "k_tp": 1.0,
+   "k_sl": 1.0
+  },
+  "thresholds": {
+   "delta": 0.05,
+   "rho": 0.5,
+   "kappa": 1.0
+  }
+ },
+ "provenance": {
+  "development_exposed": true,
+  "research_only": true,
+  "accepted": false,
+  "shadow_confirmed": false,
+  "api_whitelist": false,
+  "source": "merged_crypto_1h_2020_2026 (2025/2026 ready)",
+  "snapshot_last_bar_utc": "2026-12-19 23:00:00",
+  "exit_policy_source": "scratch/_probe_tmp/crypto_1h_fixed_results.json (2020-2024 main 2,672 entries)"
+ },
+ "merged_2025_2026": {
+  "ready": true,
+  "status": "ready",
+  "source": "/data/plan_d_runs_1226/merged_crypto_1h_2020_2026",
+  "local_mirror": "data/plan_d_cloud/runs_1226/merged_crypto_1h_2020_2026",
+  "merge_report_schema": "plan_d_mainstream_v2_crypto_1h_merged_2020_2026_v1",
+  "merge_manifest_schema": "plan_d_mainstream_v2_merged_manifest_v1",
+  "snapshot_last_bar_utc": "2026-12-19 23:00:00",
+  "data_coverage": {
+   "snapshot_history_end_exclusive": "2026-12-20 00:00:00+00:00",
+   "source_last_bar_utc": "2026-12-19 23:00:00",
+   "requested_cutoff": "2026-12-26",
+   "missing_window": "2026-12-20 00:00:00 UTC – 2026-12-26 (6 full days + partial 26th; no bars in frozen snapshot after 2026-12-19 23:00 UTC)",
+   "filled": false
+  },
+  "main_by_year": {
+   "2020": {
+    "n_closed": 561,
+    "net_bp_per_trade": 49.84515568997,
+    "net_bp_sum": 27963.13234207317,
+    "decision_status": "estimable",
+    "n_signals": 868,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2021": {
+    "n_closed": 1812,
+    "net_bp_per_trade": 10.222652840550046,
+    "net_bp_sum": 18523.44694707668,
+    "decision_status": "estimable",
+    "n_signals": 2837,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   },
+   "2022": {
+    "n_closed": 35,
+    "net_bp_per_trade": 139.88149286470681,
+    "net_bp_sum": 4895.852250264738,
+    "decision_status": "estimable",
+    "n_signals": 37,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2023": {
+    "n_closed": 144,
+    "net_bp_per_trade": 3.9136541901203463,
+    "net_bp_sum": 563.5662033773299,
+    "decision_status": "estimable",
+    "n_signals": 213,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2024": {
+    "n_closed": 120,
+    "net_bp_per_trade": -21.56046726991538,
+    "net_bp_sum": -2587.256072389846,
+    "decision_status": "estimable",
+    "n_signals": 153,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   },
+   "2025": {
+    "n_closed": 0,
+    "net_bp_per_trade": null,
+    "net_bp_sum": 0.0,
+    "n_signals": 0,
+    "n_symbols": 0,
+    "decision_status": "decision_not_estimable",
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2026": {
+    "n_closed": 27,
+    "net_bp_per_trade": 52.06336693369773,
+    "net_bp_sum": 1405.7109072098388,
+    "decision_status": "estimable",
+    "n_signals": 39,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   }
+  },
+  "control_by_year": {
+   "2020": {
+    "n_closed": 4409,
+    "net_bp_per_trade": 5.489350260859978,
+    "net_bp_sum": 24202.545300131642,
+    "decision_status": "estimable",
+    "n_signals": 7671,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2021": {
+    "n_closed": 135,
+    "net_bp_per_trade": 93.2753321826385,
+    "net_bp_sum": 12592.169844656197,
+    "decision_status": "estimable",
+    "n_signals": 204,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2022": {
+    "n_closed": 15,
+    "net_bp_per_trade": 127.8855876525352,
+    "net_bp_sum": 1918.283814788028,
+    "decision_status": "estimable",
+    "n_signals": 22,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2023": {
+    "n_closed": 179,
+    "net_bp_per_trade": 3.3330266499063494,
+    "net_bp_sum": 596.6117703332366,
+    "decision_status": "estimable",
+    "n_signals": 338,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2024": {
+    "n_closed": 285,
+    "net_bp_per_trade": -15.958174441445705,
+    "net_bp_sum": -4548.079715812026,
+    "decision_status": "estimable",
+    "n_signals": 509,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   },
+   "2025": {
+    "n_closed": 2036,
+    "net_bp_per_trade": 3.7512380312848976,
+    "net_bp_sum": 7637.520631696051,
+    "decision_status": "estimable",
+    "n_signals": 3421,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.0,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2026": {
+    "n_closed": 116,
+    "net_bp_per_trade": -22.406725508975434,
+    "net_bp_sum": -2599.1801590411505,
+    "decision_status": "estimable",
+    "n_signals": 156,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   }
+  },
+  "main_2025_2026_status": {
+   "2025": "merged_ready_main_decision_not_estimable_control_estimable",
+   "2026": "merged_ready_main_estimable_control_estimable"
+  },
+  "fingerprints": {
+   "config_hash_1h_new": "ac9e3014fcb7561b1f0ef5165436f5e5f73ccbb619ba2b5ca29d7f6cb0fb7aca",
+   "config_sha256_1h_new": "2b1f3eb6f5163dbd600ca3ce94e78b39a095a10fd9db7cb5307269a34347bb32",
+   "implementation_hash_new": "8c6fd50e4644116155bf83155c64ff6df2afe8396578da03a4ea0ab453db190c",
+   "input_hash": "0e3b7cca5ebdf1afae65d9b7948acca49ee65e33b379b123373509b26f54745e",
+   "line_manifests": {
+    "2025": {
+     "combined_inner_mask_sha256": "dffa0e6cafe935d5c7c2de9df9f88b7d4a4795e4146465676047c3c085e6fe7d",
+     "config_hash": "ac9e3014fcb7561b1f0ef5165436f5e5f73ccbb619ba2b5ca29d7f6cb0fb7aca",
+     "implementation_hash": "8c6fd50e4644116155bf83155c64ff6df2afe8396578da03a4ea0ab453db190c",
+     "model_content_sha256": "41ffe5a9d9063606778a63f362ea3c00860fa1518ace782ac411a666aac61f63",
+     "outer_mask_sha256": "42a5057046bb9019929d35b3e749c13929e8ba7d8e47342225459bf87efb0fbb",
+     "predictions_sha256": "45daa66340097c3d16dcbe782ffe25f81c9ac27550bc76ac57c35d1d708347e7",
+     "sha256": "8277f9d6f15e7aac3f171d5131fb004258b7fd2b16f35d3ab819400fe3366b61"
+    },
+    "2026": {
+     "combined_inner_mask_sha256": "a87d82a600ad99f95e89ee3a945c47cb010ab7ef8fa2e1744daf927d1d2783a4",
+     "config_hash": "ac9e3014fcb7561b1f0ef5165436f5e5f73ccbb619ba2b5ca29d7f6cb0fb7aca",
+     "implementation_hash": "8c6fd50e4644116155bf83155c64ff6df2afe8396578da03a4ea0ab453db190c",
+     "model_content_sha256": "f731e2e40e6958e9d4a3d9c1ca4f7b8cac5c534ae2a3676a49fb5d3313bc1831",
+     "outer_mask_sha256": "9489ad6fa2d2bb0ab5548562f7206f7f24ea98bbc0d3cfc3285c75803c0da1a6",
+     "predictions_sha256": "d89e5fa160223e57372abee0831a8516c390081e16a13278a50c3eeadf4477bc",
+     "sha256": "f9b86719b27a2ba1441d867353ed3dcb0ed5461a242c74f7d3cff6b9ba55db85"
+    }
+   }
+  },
+  "consistency": {
+   "duplicate_signal_ids": {
+    "main": 0,
+    "control": 0
+   },
+   "duplicate_symbol_signal_t_keys": {
+    "main": 0,
+    "control": 0
+   },
+   "paired_recompute_max_abs_diff_vs_source": {
+    "main": 0.0,
+    "control": 0.0
+   },
+   "nonoverlap_errors_after_reconcile": {
+    "main": [],
+    "control": []
+   },
+   "line_sha256_verification": {
+    "2025": {
+     "files": 27,
+     "mismatches": [],
+     "ok": true
+    },
+    "2026": {
+     "files": 27,
+     "mismatches": [],
+     "ok": true
+    }
+   },
+   "old_run_checksums": {
+    "files": 47,
+    "mismatches": [],
+    "ok": true
+   }
+  },
+  "sha256_verification": {
+   "local_mirror_checked_files": 28,
+   "local_mirror_missing_files": [
+    "shared/predictions_2025_2026.jsonl",
+    "shared/stitched_model_trial_events.jsonl"
+   ],
+   "local_mirror_mismatched_files": [],
+   "server_remote_sha256_verified": true,
+   "server_remote_path": "/data/plan_d_runs_1226/merged_crypto_1h_2020_2026",
+   "note": "服务器 sha256sum -c 全部 OK；本地镜像由 download_results 跳过 2 个超大流文件，其余关键 JSON/JSONL 逐字节一致"
+  }
+ }
+}
