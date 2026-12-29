@@ -422,7 +422,19 @@
    "source_commit": "7af6431ca2aa3d7ccdb159ad656eed4b42f3cf4b",
    "deleted_in_commit": null,
    "archived_at": "2026-12-28T03:14:53Z"
+  },
+  {
+   "source_repo": "zzzddrsss/e7-crypto-1d-annual-data",
+   "source_repo_name": "e7-crypto-1d-annual-data",
+   "source_path": "daily/20261227.json",
+   "archive_path": "e7-crypto-1d-annual-data/daily/20261227.json",
+   "bytes": 86062,
+   "sha256": "3f1abe4867ec90747dcb4ee921f54f3fae37092490eb2702b8e0fbf1f4c387aa",
+   "restored_from_history": false,
+   "source_commit": null,
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-29T07:31:05Z"
   }
  ],
- "updated_at": "2026-12-29T07:30:41Z"
+ "updated_at": "2026-12-29T07:31:05Z"
 }
