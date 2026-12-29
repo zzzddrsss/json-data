@@ -378,6 +378,18 @@
   {
    "source_repo": "zzzddrsss/e6-crypto-1h-annual-data",
    "source_repo_name": "e6-crypto-1h-annual-data",
+   "source_path": "intraday/snapshots/20261229T0000Z.json",
+   "archive_path": "e6-crypto-1h-annual-data/intraday/snapshots/20261229T0000Z.json",
+   "bytes": 129396,
+   "sha256": "d172e902638559813003c2fa1876a465e0af0f2df8386d2c2f29246413cfd1b3",
+   "restored_from_history": false,
+   "source_commit": null,
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-29T07:57:58Z"
+  },
+  {
+   "source_repo": "zzzddrsss/e6-crypto-1h-annual-data",
+   "source_repo_name": "e6-crypto-1h-annual-data",
    "source_path": "variables/annual_base_v1/2fa185114260/annual_variables.json",
    "archive_path": "e6-crypto-1h-annual-data/variables/annual_base_v1/2fa185114260/annual_variables.json",
    "bytes": 27241,
@@ -436,5 +448,5 @@
    "archived_at": "2026-12-29T07:31:05Z"
   }
  ],
- "updated_at": "2026-12-29T07:31:05Z"
+ "updated_at": "2026-12-29T07:57:58Z"
 }
