@@ -150,6 +150,30 @@
   {
    "source_repo": "zzzddrsss/e4-market47-data",
    "source_repo_name": "e4-market47-data",
+   "source_path": "daily/2026-12-28.json",
+   "archive_path": "e4-market47-data/daily/2026-12-28.json",
+   "bytes": 116504,
+   "sha256": "557f5cf15312a6b829ce5ba63ea4f8ad39f1eac398e1d315b8f4e4eb0d1149cf",
+   "restored_from_history": false,
+   "source_commit": null,
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-29T17:24:56Z"
+  },
+  {
+   "source_repo": "zzzddrsss/e4-market47-data",
+   "source_repo_name": "e4-market47-data",
+   "source_path": "daily/2026-12-28.json.gz",
+   "archive_path": "e4-market47-data/daily/2026-12-28.json.gz",
+   "bytes": 41632,
+   "sha256": "b6456ae27242e1c59c2ceea662607dba20aba268959adf95f983fd1e652aae20",
+   "restored_from_history": false,
+   "source_commit": null,
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-29T17:24:56Z"
+  },
+  {
+   "source_repo": "zzzddrsss/e4-market47-data",
+   "source_repo_name": "e4-market47-data",
    "source_path": "out/2026-12-16.json",
    "archive_path": "e4-market47-data/out/2026-12-16.json",
    "bytes": 116961,
@@ -460,5 +484,5 @@
    "archived_at": "2026-12-29T07:31:05Z"
   }
  ],
- "updated_at": "2026-12-29T16:20:21Z"
+ "updated_at": "2026-12-29T17:24:56Z"
 }
