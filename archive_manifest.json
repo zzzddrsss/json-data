@@ -148,6 +148,18 @@
    "archived_at": "2026-12-28T03:14:53Z"
   },
   {
+   "source_repo": "zzzddrsss/e5-adr-rwa-data",
+   "source_repo_name": "e5-adr-rwa-data",
+   "source_path": "daily/20261228.json",
+   "archive_path": "e5-adr-rwa-data/daily/20261228.json",
+   "bytes": 13187,
+   "sha256": "3d08f7921a7953240f24e9fa8ddabf3a918a3eb4d9ef87130825e0d5ccdf3dff",
+   "restored_from_history": false,
+   "source_commit": null,
+   "deleted_in_commit": null,
+   "archived_at": "2026-12-29T03:53:47Z"
+  },
+  {
    "source_repo": "zzzddrsss/e6-crypto-1h-annual-data",
    "source_repo_name": "e6-crypto-1h-annual-data",
    "source_path": "daily/20261225.json",
@@ -376,5 +388,5 @@
    "archived_at": "2026-12-28T03:14:53Z"
   }
  ],
- "updated_at": "2026-12-29T00:33:01Z"
+ "updated_at": "2026-12-29T03:53:47Z"
 }
