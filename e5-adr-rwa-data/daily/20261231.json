@@ -1,0 +1,560 @@
+{
+ "version": "E5_ADR_RWA_V1",
+ "mode": "E5（ADR+RWA）",
+ "evidence_class": "development_exposed",
+ "research_only": true,
+ "accepted": false,
+ "generated_at": "2026-12-31T07:30:28.451488+00:00",
+ "activated_at": "2026-12-28T08:08:04.134445+00:00",
+ "activation_entry_date": "2026-12-25",
+ "market_date": "2026-12-30",
+ "active": {
+  "cycle_id": "E5_ADR_RWA_V1-2026-12-25",
+  "entry_date": "2026-12-25",
+  "exit_date": null,
+  "status": "pending",
+  "long_names": [
+   "MU",
+   "SKHY",
+   "TSM"
+  ],
+  "short_names": [
+   "COIN",
+   "GOOGL",
+   "MSFT"
+  ],
+  "ranks": {
+   "SKHY": 1,
+   "MU": 2,
+   "TSM": 3,
+   "NVDA": 4,
+   "TSLA": 5,
+   "QQQ": 6,
+   "SPY": 7,
+   "AAPL": 8,
+   "GOOGL": 9,
+   "MSFT": 10,
+   "COIN": 11
+  },
+  "past_bp": {
+   "MU": -594.1230085626654,
+   "QQQ": 40.54827870383188,
+   "NVDA": -80.06522850994519,
+   "SPY": 174.33951917030396,
+   "TSLA": -2.9664983320460365,
+   "GOOGL": 292.3876713091272,
+   "AAPL": 231.77596415654028,
+   "MSFT": 292.89097482761815,
+   "COIN": 471.9264463803668,
+   "TSM": -218.9668410225471,
+   "SKHY": -607.7472781205846
+  },
+  "entry_prices": {
+   "MU": 757.01,
+   "QQQ": 678.75,
+   "NVDA": 140.06,
+   "SPY": 738.43,
+   "TSLA": 391.92,
+   "GOOGL": 290.58,
+   "AAPL": 345.1,
+   "MSFT": 464.84,
+   "COIN": 97.96,
+   "TSM": 346.81,
+   "SKHY": 123.89
+  },
+  "n_symbols": 11,
+  "elapsed_days": 3,
+  "hold_days": 5,
+  "remaining_days": 2
+ },
+ "last_closed": null,
+ "progress": {
+  "completed": 0,
+  "total_completed": 0,
+  "target": 30,
+  "cum_net_bp": 0.0,
+  "avg_net_bp": null,
+  "win_share": null,
+  "validation_complete": false,
+  "accepted": false,
+  "history_periods_included": 0
+ },
+ "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd",
+ "rules": {
+  "close": "纽约 15:00–16:00 ET 已完成 1H bar 的收盘价",
+  "lookback_days": 5,
+  "hold_days": 5,
+  "long_q": 3,
+  "short_q": 3,
+  "cost_bp_leg": 20.0,
+  "cost_bp_pair": 40.0,
+  "pool": [
+   "MU",
+   "QQQ",
+   "NVDA",
+   "SPY",
+   "TSLA",
+   "GOOGL",
+   "AAPL",
+   "MSFT",
+   "COIN",
+   "TSM",
+   "SKHY"
+  ],
+  "min_universe": 10,
+  "overlapping": false,
+  "exit_policy": {
+   "mode": "fixed_hold",
+   "hold_days_range": [
+    4,
+    5
+   ],
+   "default_hold_days": 5,
+   "wide_barrier_bp": {
+    "take_profit_bp": 500.0,
+    "stop_loss_bp": 500.0,
+    "horizon_days": 5
+   },
+   "movetp_bp": {
+    "activate_bp": 500.0,
+    "trail_bp": 200.0,
+    "initial_stop_bp": 350.0,
+    "lock_profit": true
+   },
+   "max_loss_pct": 5.0,
+   "max_loss_basis": "net_including_round_trip_cost",
+   "max_loss_fill": "intrabar_stop_or_gap_open_adverse_first",
+   "max_loss_scope": "per_leg",
+   "max_hold_days_default": 5,
+   "avoid_defaults": [
+    "bp_300_150",
+    "trail_bp_300_200",
+    "long_hold_24d"
+   ],
+   "gate": {
+    "conflict_margin_pp": 5.0,
+    "soft_only": true,
+    "hard_veto": false,
+    "affects_ledger": false
+   },
+   "provenance": {
+    "source": "docs/机会捕获口径研究_20261225.html",
+    "evidence_class": "development_exposed",
+    "development_exposed": true,
+    "research_only": true,
+    "accepted": false,
+    "shadow_confirmed": false
+   }
+  },
+  "gate_conflict_margin": 0.05
+ },
+ "data_errors": [],
+ "note": "前向影子验证中；历史研究周期未计入 30 期。非投资建议",
+ "schema": "e5_adr_rwa_daily_v1",
+ "engine": "E5",
+ "engine_version": "E5_ADR_RWA_V1",
+ "as_of": "2026-12-31",
+ "data_cutoff": "2026-12-31T07:00:00Z",
+ "next_update_at": "2027-01-01T01:00:00Z",
+ "frozen_basis": {
+  "version": "v1",
+  "basis_id": "e5-adr-rwa-2026-12-28-v1",
+  "manifest_sha256": "1d4cd6e79fe2f447344d727ef9746957e6725c22fcc8aa05126a049e2a940644",
+  "manifest_file_sha256": "0dad6231f6a5968d99f30cd832012a0e36d54209ebd111228215eaf5b049e711",
+  "baseline_day": "2026-12-28",
+  "rule_hash": "52d27e2f91af8902d25c37a5efc49024c5873af3c5ca64f585b7bd84dc2a26bd"
+ },
+ "base": {
+  "file": "e5_base_state.npz",
+  "manifest_sha256": "9e9bc68f8da7020833989dede1a4118d4c64d94c36335a96136755e09d12eccb",
+  "sha256": "ff7acf69b18687dfcf13a4d42f65e562ca0b7957c019f09c64dcedc4b3c1f7d0",
+  "bytes": 7903,
+  "date_min": "2026-01-29",
+  "date_max": "2026-12-30",
+  "n_dates": 240,
+  "coverage_summary": {
+   "symbols_total": 11,
+   "symbols_ready": 11,
+   "date_min": "2026-01-29",
+   "date_max": "2026-12-30",
+   "n_dates": 240,
+   "first_bar_min_utc": "2026-01-29T11:00:00Z",
+   "last_bar_max_utc": "2026-12-31T07:00:00Z",
+   "min_coverage_ratio": 1.0,
+   "max_coverage_ratio": 1.0
+  },
+  "coverage": {
+   "MU": {
+    "contract": "MU_USDT",
+    "first_bar_utc": "2026-02-06T10:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 7867,
+    "pages": 1,
+    "first_close_date": "2026-02-06",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 234,
+    "expected_close_dates": 234,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": true,
+     "breaks": [
+      {
+       "date": "2026-06-24",
+       "ratio": 1.1449238095238097,
+       "ret": 0.14492380952380968
+      }
+     ],
+     "breaks_after": 0
+    }
+   },
+   "QQQ": {
+    "contract": "QQQ_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "NVDA": {
+    "contract": "NVDA_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": true,
+     "breaks": [
+      {
+       "date": "2026-11-23",
+       "ratio": 1.1772992108562579,
+       "ret": 0.17729921085625788
+      },
+      {
+       "date": "2026-11-23",
+       "ratio": 1.1772992108562579,
+       "ret": 0.17729921085625788
+      },
+      {
+       "date": "2026-11-23",
+       "ratio": 1.1772992108562579,
+       "ret": 0.17729921085625788
+      },
+      {
+       "date": "2026-11-23",
+       "ratio": 1.1772992108562579,
+       "ret": 0.17729921085625788
+      }
+     ],
+     "breaks_after": 0
+    }
+   },
+   "SPY": {
+    "contract": "SPY_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "TSLA": {
+    "contract": "TSLA_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "GOOGL": {
+    "contract": "GOOGL_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "AAPL": {
+    "contract": "AAPL_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "MSFT": {
+    "contract": "MSFT_USDT",
+    "first_bar_utc": "2026-01-29T11:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 8058,
+    "pages": 1,
+    "first_close_date": "2026-01-29",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 240,
+    "expected_close_dates": 240,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "COIN": {
+    "contract": "COIN_USDT",
+    "first_bar_utc": "2026-09-03T06:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 2855,
+    "pages": 1,
+    "first_close_date": "2026-09-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 85,
+    "expected_close_dates": 85,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "TSM": {
+    "contract": "TSM_USDT",
+    "first_bar_utc": "2026-03-03T04:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 7273,
+    "pages": 1,
+    "first_close_date": "2026-03-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 217,
+    "expected_close_dates": 217,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": false,
+     "breaks": [],
+     "breaks_after": 0
+    }
+   },
+   "SKHY": {
+    "contract": "SKHY_USDT",
+    "first_bar_utc": "2026-07-03T05:00:00Z",
+    "last_bar_utc": "2026-12-31T07:00:00Z",
+    "last_bar_end_utc": "2026-12-31T08:00:00Z",
+    "n_1h_bars": 4344,
+    "pages": 1,
+    "first_close_date": "2026-07-03",
+    "last_close_date": "2026-12-30",
+    "n_close_dates": 129,
+    "expected_close_dates": 129,
+    "coverage_ratio": 1.0,
+    "missing_close_dates_count": 0,
+    "missing_close_dates_sample": [],
+    "price_scale": {
+     "policy": "rebase",
+     "changed": true,
+     "breaks": [
+      {
+       "date": "2026-07-28",
+       "ratio": 0.8853789947597608,
+       "ret": -0.11462100524023922
+      }
+     ],
+     "breaks_after": 0
+    }
+   }
+  }
+ },
+ "price_marks": {
+  "MU": {
+   "price": 695.2,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "QQQ": {
+   "price": 669.72,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "NVDA": {
+   "price": 136.49,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "SPY": {
+   "price": 729.61,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "TSLA": {
+   "price": 387.19,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "GOOGL": {
+   "price": 281.3,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "AAPL": {
+   "price": 339.12,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "MSFT": {
+   "price": 461.67,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "COIN": {
+   "price": 97.52,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "TSM": {
+   "price": 344.15,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  },
+  "SKHY": {
+   "price": 116.41,
+   "bar_end_utc": "2026-12-31T07:00:00+00:00"
+  }
+ },
+ "closed": [],
+ "ledger_meta": {
+  "version": "E5_ADR_RWA_V1",
+  "activated_at": "2026-12-28T08:08:04.134445+00:00",
+  "activation_entry_date": "2026-12-25",
+  "history_imported": false,
+  "updated_at": "2026-12-28T08:08:04.134445+00:00"
+ },
+ "split_repairs": [
+  {
+   "symbol": "MU",
+   "date": "2026-06-24",
+   "ratio": 1.1449238095238097,
+   "ret": 0.14492380952380968,
+   "stage": "base_build"
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2026-11-23",
+   "ratio": 1.1772992108562579,
+   "ret": 0.17729921085625788,
+   "stage": "base_build"
+  },
+  {
+   "symbol": "SKHY",
+   "date": "2026-07-28",
+   "ratio": 0.8853789947597608,
+   "ret": -0.11462100524023922,
+   "stage": "base_build"
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2026-11-23",
+   "ny_date": "2026-11-23",
+   "ratio": 1.1772992108562579,
+   "ret": 0.17729921085625788,
+   "stage": "daily_incremental"
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2026-11-23",
+   "ny_date": "2026-11-23",
+   "ratio": 1.1772992108562579,
+   "ret": 0.17729921085625788,
+   "stage": "daily_incremental"
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2026-11-23",
+   "ny_date": "2026-11-23",
+   "ratio": 1.1772992108562579,
+   "ret": 0.17729921085625788,
+   "stage": "daily_incremental"
+  }
+ ],
+ "data_source": "gate_futures_1h",
+ "flags": {
+  "development_exposed": true,
+  "research_only": true,
+  "accepted": false
+ }
+}
